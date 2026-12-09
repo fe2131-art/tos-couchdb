@@ -1,0 +1,138 @@
+# ============================================================
+# Multilingual file for the Apache CouchDB TOS 7 Docker application.
+# File name MUST be: couchdb.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB 是 TerraMaster NAS 上的文档数据库：在单个容器中通过 HTTP JSON API 和 Fauxton 网页界面存储、查询和复制 JSON 文档。基于官方 Apache CouchDB 容器镜像打包（Apache-2.0）。所有数据库都保存在 TOS 数据文件夹中。管理员用户为 admin，其密码在首次启动时随机生成并保存在数据文件夹的 .admin_password 文件中；请读取该文件登录 Fauxton（/_utils/）并完成一次性设置以创建系统数据库。请妥善保管该文件并随数据一起备份。连接为明文 HTTP，请仅在可信局域网中使用，切勿暴露到互联网。这是单节点安装，不提供集群功能。首次下载约 151 MB。"
+
+[zh-hk]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB 是 TerraMaster NAS 上的文件資料庫：在單個容器中透過 HTTP JSON API 和 Fauxton 網頁介面儲存、查詢和複寫 JSON 文件。基於官方 Apache CouchDB 容器映像打包（Apache-2.0）。所有資料庫都保存在 TOS 資料資料夾中。管理員使用者為 admin，其密碼在首次啟動時隨機產生並保存在資料資料夾的 .admin_password 檔案中；請讀取該檔案登入 Fauxton（/_utils/）並完成一次性設定以建立系統資料庫。請妥善保管該檔案並隨資料一起備份。連線為明文 HTTP，請僅在可信區域網路中使用，切勿暴露到網際網路。這是單節點安裝，不提供叢集功能。首次下載約 151 MB。"
+
+[en-us]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB is a document database for your TerraMaster NAS: store, query and replicate JSON documents over an HTTP JSON API and the Fauxton web UI, in a single container. Packaged from the official Apache CouchDB container image (Apache-2.0). All databases are kept in the TOS data folder. The admin user is admin; its password is generated randomly on first start and saved as .admin_password in the data folder. Read that file to sign in to Fauxton (/_utils/) and run the one-time setup that creates the system databases. Keep the file private and backed up with your data. The connection is plain HTTP: trusted LAN only, never expose it to the internet. This is a single-node install; clustering is not available. The first download is about 151 MB."
+
+[ko-kr]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB는 TerraMaster NAS용 문서 데이터베이스로, 단일 컨테이너에서 HTTP JSON API와 Fauxton 웹 UI를 통해 JSON 문서를 저장, 조회, 복제합니다. 공식 Apache CouchDB 컨테이너 이미지(Apache-2.0)로 패키징되었습니다. 모든 데이터베이스는 TOS 데이터 폴더에 보관됩니다. 관리자 사용자는 admin이며 비밀번호는 첫 시작 시 무작위로 생성되어 데이터 폴더의 .admin_password 파일에 저장됩니다. 그 파일을 읽어 Fauxton(/_utils/)에 로그인하고 시스템 데이터베이스를 만드는 일회성 설정을 실행하십시오. 파일을 비공개로 유지하고 데이터와 함께 백업하십시오. 연결은 평문 HTTP이므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. 단일 노드 설치이며 클러스터링은 제공되지 않습니다. 첫 다운로드는 약 151 MB입니다."
+
+[ja-jp]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB は TerraMaster NAS 上で動作するドキュメントデータベースで、単一のコンテナで HTTP JSON API と Fauxton ウェブ UI を通じて JSON ドキュメントを保存・検索・複製できます。公式 Apache CouchDB コンテナイメージ（Apache-2.0）でパッケージングされています。すべてのデータベースは TOS データフォルダに保存されます。管理者ユーザーは admin で、パスワードは初回起動時にランダム生成され、データフォルダの .admin_password ファイルに保存されます。そのファイルを読んで Fauxton（/_utils/）にログインし、システムデータベースを作成する初回セットアップを実行してください。ファイルは非公開に保ち、データと一緒にバックアップしてください。接続は平文 HTTP のため、信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。単一ノード構成で、クラスタリングは利用できません。初回ダウンロードは約 151 MB です。"
+
+[de-de]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB ist eine Dokumentendatenbank für Ihr TerraMaster NAS: Speichern, Abfragen und Replizieren von JSON-Dokumenten über eine HTTP-JSON-API und die Fauxton-Weboberfläche in einem einzigen Container. Gepackt aus dem offiziellen Apache-CouchDB-Container-Image (Apache-2.0). Alle Datenbanken liegen im TOS-Datenordner. Der Admin-Benutzer ist admin; sein Passwort wird beim ersten Start zufällig erzeugt und als .admin_password im Datenordner gespeichert. Lesen Sie diese Datei, um sich bei Fauxton (/_utils/) anzumelden und die einmalige Einrichtung auszuführen, die die Systemdatenbanken erstellt. Halten Sie die Datei privat und sichern Sie sie mit Ihren Daten. Die Verbindung ist unverschlüsseltes HTTP: nur im vertrauenswürdigen LAN verwenden, niemals dem Internet aussetzen. Dies ist eine Einzelknoten-Installation; Clustering ist nicht verfügbar. Der erste Download beträgt etwa 151 MB."
+
+[fr-fr]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB est une base de données documentaire pour votre NAS TerraMaster : stockez, interrogez et répliquez des documents JSON via une API HTTP JSON et l'interface web Fauxton, dans un seul conteneur. Packagé à partir de l'image de conteneur officielle Apache CouchDB (Apache-2.0). Toutes les bases sont conservées dans le dossier de données TOS. L'utilisateur admin est admin ; son mot de passe est généré aléatoirement au premier démarrage et enregistré sous le nom .admin_password dans le dossier de données. Lisez ce fichier pour vous connecter à Fauxton (/_utils/) et lancer la configuration unique qui crée les bases système. Gardez ce fichier privé et sauvegardez-le avec vos données. La liaison est en HTTP en clair : réseau local de confiance uniquement, ne l'exposez jamais à Internet. Installation mononœud ; le clustering n'est pas disponible. Le premier téléchargement est d'environ 151 Mo."
+
+[it-it]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB è un database documentale per il tuo NAS TerraMaster: memorizza, interroga e replica documenti JSON tramite un'API HTTP JSON e l'interfaccia web Fauxton, in un singolo container. Pacchettizzato dall'immagine container ufficiale Apache CouchDB (Apache-2.0). Tutti i database sono conservati nella cartella dati TOS. L'utente amministratore è admin; la sua password viene generata casualmente al primo avvio e salvata come .admin_password nella cartella dati. Leggi quel file per accedere a Fauxton (/_utils/) ed eseguire la configurazione una tantum che crea i database di sistema. Mantieni il file privato e copialo insieme ai tuoi dati. La connessione è HTTP in chiaro: solo LAN fidata, non esporlo mai a Internet. Installazione a nodo singolo; il clustering non è disponibile. Il primo download è di circa 151 MB."
+
+[es-es]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB es una base de datos documental para tu NAS TerraMaster: guarda, consulta y replica documentos JSON mediante una API HTTP JSON y la interfaz web Fauxton, en un solo contenedor. Empaquetado desde la imagen de contenedor oficial de Apache CouchDB (Apache-2.0). Todas las bases de datos se guardan en la carpeta de datos de TOS. El usuario administrador es admin; su contraseña se genera aleatoriamente en el primer inicio y se guarda como .admin_password en la carpeta de datos. Lee ese archivo para iniciar sesión en Fauxton (/_utils/) y ejecutar la configuración única que crea las bases de datos del sistema. Mantén el archivo privado y haz copia junto con tus datos. La conexión es HTTP sin cifrar: solo en una LAN de confianza, nunca lo expongas a Internet. Instalación de un solo nodo; la agrupación en clúster no está disponible. La primera descarga es de unos 151 MB."
+
+[hu-hu]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Az Apache CouchDB dokumentumadatbázis a TerraMaster NAS-on: JSON-dokumentumok tárolása, lekérdezése és replikálása HTTP JSON API-n és a Fauxton webes felületen keresztül, egyetlen konténerben. A hivatalos Apache CouchDB konténerképből csomagolva (Apache-2.0). Minden adatbázis a TOS adatkönyvtárában található. Az adminisztrátor felhasználó az admin; jelszava az első indításkor véletlenszerűen generálódik, és .admin_password néven az adatkönyvtárba kerül. Olvassa el ezt a fájlt a Fauxtonba (/_utils/) való bejelentkezéshez, és futtassa az egyszeri beállítást, amely létrehozza a rendszeradatbázisokat. Tartsa a fájlt privátként, és készítsen róla biztonsági másolatot az adataival együtt. A kapcsolat titkosítatlan HTTP: csak megbízható LAN-on használja, soha ne tegye ki az internetnek. Egycsomópontos telepítés; a fürtözés nem érhető el. Az első letöltés körülbelül 151 MB."
+
+[pl-pl]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB to dokumentowa baza danych dla Twojego NAS TerraMaster: przechowuj, zapytuj i replikuj dokumenty JSON przez HTTP JSON API i interfejs webowy Fauxton, w jednym kontenerze. Spakowane z oficjalnego obrazu kontenera Apache CouchDB (Apache-2.0). Wszystkie bazy danych są przechowywane w folderze danych TOS. Użytkownik administratora to admin; jego hasło jest generowane losowo przy pierwszym uruchomieniu i zapisywane jako .admin_password w folderze danych. Odczytaj ten plik, aby zalogować się do Fauxton (/_utils/) i wykonać jednorazową konfigurację tworzącą bazy systemowe. Trzymaj plik prywatnie i twórz jego kopię wraz z danymi. Połączenie to zwykły HTTP: tylko zaufana sieć LAN, nigdy nie wystawiaj go do internetu. Instalacja jednowęzłowa; klastrowanie jest niedostępne. Pierwsze pobranie to około 151 MB."
+
+[tr-tr]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB, TerraMaster NAS'ınız için bir belge veritabanıdır: tek bir kapsayıcıda HTTP JSON API ve Fauxton web arayüzü üzerinden JSON belgelerini saklayın, sorgulayın ve çoğaltın. Resmi Apache CouchDB kapsayıcı görüntüsünden paketlenmiştir (Apache-2.0). Tüm veritabanları TOS veri klasöründe tutulur. Yönetici kullanıcısı admin'dir; parolası ilk başlatmada rastgele üretilir ve veri klasöründe .admin_password olarak kaydedilir. Fauxton'a (/_utils/) giriş yapmak ve sistem veritabanlarını oluşturan tek seferlik kurulumu çalıştırmak için bu dosyayı okuyun. Dosyayı gizli tutun ve verilerinizle birlikte yedekleyin. Bağlantı düz HTTP'dir: yalnızca güvenilir LAN'da kullanın, asla internete açmayın. Tek düğümlü kurulumdur; kümeleme kullanılamaz. İlk indirme yaklaşık 151 MB'dir."
+
+[ru-ru]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB — документная база данных для вашего NAS TerraMaster: хранение, запросы и репликация JSON-документов через HTTP JSON API и веб-интерфейс Fauxton в одном контейнере. Упаковано из официального образа контейнера Apache CouchDB (Apache-2.0). Все базы данных хранятся в папке данных TOS. Пользователь-администратор — admin; его пароль случайно генерируется при первом запуске и сохраняется как .admin_password в папке данных. Прочитайте этот файл, чтобы войти в Fauxton (/_utils/) и выполнить однократную настройку, создающую системные базы данных. Храните файл в тайне и делайте его резервную копию вместе с данными. Соединение — обычный HTTP: только доверенная локальная сеть, никогда не открывайте доступ из интернета. Одноузловая установка; кластеризация недоступна. Первая загрузка — около 151 МБ."
+
+[pt-pt]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "O Apache CouchDB é uma base de dados documental para o seu NAS TerraMaster: armazene, consulte e replique documentos JSON através de uma API HTTP JSON e da interface web Fauxton, num único contentor. Empacotado a partir da imagem de contentor oficial do Apache CouchDB (Apache-2.0). Todas as bases de dados ficam na pasta de dados do TOS. O utilizador administrador é admin; a sua palavra-passe é gerada aleatoriamente no primeiro arranque e guardada como .admin_password na pasta de dados. Leia esse ficheiro para iniciar sessão no Fauxton (/_utils/) e executar a configuração única que cria as bases de dados do sistema. Mantenha o ficheiro privado e faça cópia de segurança juntamente com os seus dados. A ligação é HTTP simples: apenas LAN de confiança, nunca o exponha à Internet. Instalação de nó único; o clustering não está disponível. O primeiro download é de cerca de 151 MB."
+
+[cs-cz]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB je dokumentová databáze pro váš NAS TerraMaster: ukládejte, dotazujte a replikujte JSON dokumenty přes HTTP JSON API a webové rozhraní Fauxton v jediném kontejneru. Zabalené z oficiálního obrazu kontejneru Apache CouchDB (Apache-2.0). Všechny databáze jsou uloženy ve složce dat TOS. Uživatel správce je admin; jeho heslo se při prvním spuštění náhodně vygeneruje a uloží jako .admin_password ve složce dat. Přečtěte tento soubor, přihlaste se do Fauxtonu (/_utils/) a spusťte jednorázové nastavení, které vytvoří systémové databáze. Soubor uchovávejte v soukromí a zálohujte ho spolu s daty. Připojení je prosté HTTP: pouze důvěryhodná LAN, nikdy ho nevystavujte internetu. Instalace s jedním uzlem; clustering není k dispozici. První stažení má asi 151 MB."
+
+[da-dk]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB er en dokumentdatabase til din TerraMaster NAS: gem, forespørg og repliker JSON-dokumenter via et HTTP JSON API og Fauxton-webgrænsefladen i en enkelt container. Pakket fra det officielle Apache CouchDB-containerimage (Apache-2.0). Alle databaser opbevares i TOS-datamappen. Administratorbrugeren er admin; adgangskoden genereres tilfældigt ved første start og gemmes som .admin_password i datamappen. Læs filen for at logge ind på Fauxton (/_utils/) og køre den engangsopsætning, der opretter systemdatabaserne. Hold filen privat, og sikkerhedskopier den sammen med dine data. Forbindelsen er almindelig HTTP: kun betroet LAN, udsæt den aldrig for internettet. Enkeltknudeinstallation; clustering er ikke tilgængelig. Første download er ca. 151 MB."
+
+[nl-nl]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB is een documentdatabase voor uw TerraMaster NAS: sla JSON-documenten op, bevraag en repliceer ze via een HTTP JSON API en de Fauxton-webinterface, in één container. Verpakt vanuit de officiële Apache CouchDB-containerimage (Apache-2.0). Alle databases staan in de TOS-gegevensmap. De beheerdersgebruiker is admin; het wachtwoord wordt bij de eerste start willekeurig gegenereerd en opgeslagen als .admin_password in de gegevensmap. Lees dat bestand om in te loggen op Fauxton (/_utils/) en de eenmalige installatie uit te voeren die de systeemdatabases aanmaakt. Houd het bestand privé en maak er een back-up van samen met uw gegevens. De verbinding is gewoon HTTP: alleen vertrouwd LAN, stel het nooit bloot aan internet. Installatie met één knooppunt; clustering is niet beschikbaar. De eerste download is ongeveer 151 MB."
+
+[nb-no]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB er en dokumentdatabase for TerraMaster NAS-en din: lagre, spør og repliker JSON-dokumenter via et HTTP JSON API og Fauxton-nettgrensesnittet, i én container. Pakket fra det offisielle Apache CouchDB-containerbildet (Apache-2.0). Alle databaser lagres i TOS-datamappen. Administratorbrukeren er admin; passordet genereres tilfeldig ved første oppstart og lagres som .admin_password i datamappen. Les filen for å logge inn på Fauxton (/_utils/) og kjøre engangsoppsettet som oppretter systemdatabasene. Hold filen privat og sikkerhetskopier den sammen med dataene dine. Tilkoblingen er vanlig HTTP: bare betrodd LAN, aldri eksponer den for internett. Enkeltnodeinstallasjon; klynging er ikke tilgjengelig. Første nedlasting er ca. 151 MB."
+
+[sv-se]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB är en dokumentdatabas för din TerraMaster NAS: lagra, fråga och replikera JSON-dokument via ett HTTP JSON API och Fauxtons webbgränssnitt, i en enda container. Paketerat från den officiella Apache CouchDB-containeravbilden (Apache-2.0). Alla databaser lagras i TOS-datamappen. Administratörsanvändaren är admin; lösenordet genereras slumpmässigt vid första starten och sparas som .admin_password i datamappen. Läs filen för att logga in på Fauxton (/_utils/) och köra engångsinstallationen som skapar systemdatabaserna. Håll filen privat och säkerhetskopiera den tillsammans med dina data. Anslutningen är vanlig HTTP: endast betrott LAN, exponera den aldrig mot internet. Installation med en nod; klustring är inte tillgänglig. Första nedladdningen är cirka 151 MB."
+
+[el-gr]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Το Apache CouchDB είναι μια βάση δεδομένων εγγράφων για το TerraMaster NAS σας: αποθηκεύστε, αναζητήστε και αναπαράγετε έγγραφα JSON μέσω HTTP JSON API και της διαδικτυακής διεπαφής Fauxton, σε ένα μόνο container. Πακεταρισμένο από την επίσημη εικόνα container Apache CouchDB (Apache-2.0). Όλες οι βάσεις δεδομένων φυλάσσονται στον φάκελο δεδομένων TOS. Ο χρήστης διαχειριστής είναι admin· ο κωδικός του δημιουργείται τυχαία στην πρώτη εκκίνηση και αποθηκεύεται ως .admin_password στον φάκελο δεδομένων. Διαβάστε αυτό το αρχείο για να συνδεθείτε στο Fauxton (/_utils/) και να εκτελέσετε τη μοναδική εγκατάσταση που δημιουργεί τις βάσεις συστήματος. Κρατήστε το αρχείο ιδιωτικό και δημιουργήστε αντίγραφο ασφαλείας μαζί με τα δεδομένα σας. Η σύνδεση είναι απλό HTTP: μόνο αξιόπιστο LAN, ποτέ μην το εκθέτετε στο διαδίκτυο. Εγκατάσταση ενός κόμβου· η συστοιχία δεν είναι διαθέσιμη. Η πρώτη λήψη είναι περίπου 151 MB."
+
+[ro-ro]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB este o bază de date documentară pentru NAS-ul dvs. TerraMaster: stocați, interogați și replicați documente JSON printr-un API HTTP JSON și interfața web Fauxton, într-un singur container. Împachetat din imaginea oficială de container Apache CouchDB (Apache-2.0). Toate bazele de date sunt păstrate în folderul de date TOS. Utilizatorul administrator este admin; parola sa este generată aleatoriu la prima pornire și salvată ca .admin_password în folderul de date. Citiți acel fișier pentru a vă conecta la Fauxton (/_utils/) și a rula configurarea unică ce creează bazele de date de sistem. Păstrați fișierul privat și faceți-i copie de rezervă împreună cu datele. Conexiunea este HTTP simplu: doar LAN de încredere, nu îl expuneți niciodată la internet. Instalare cu un singur nod; clusteringul nu este disponibil. Prima descărcare este de aproximativ 151 MB."
+
+[th-th]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB คือฐานข้อมูลเอกสารสำหรับ TerraMaster NAS ของคุณ: จัดเก็บ ค้นหา และจำลองเอกสาร JSON ผ่าน HTTP JSON API และเว็บอินเทอร์เฟซ Fauxton ในคอนเทนเนอร์เดียว บรรจุจากอิมเมจคอนเทนเนอร์ Apache CouchDB อย่างเป็นทางการ (Apache-2.0) ฐานข้อมูลทั้งหมดเก็บไว้ในโฟลเดอร์ข้อมูล TOS ผู้ใช้ผู้ดูแลคือ admin รหัสผ่านจะถูกสร้างแบบสุ่มเมื่อเริ่มครั้งแรกและบันทึกเป็น .admin_password ในโฟลเดอร์ข้อมูล อ่านไฟล์นั้นเพื่อเข้าสู่ระบบ Fauxton (/_utils/) และเรียกใช้การตั้งค่าครั้งเดียวที่สร้างฐานข้อมูลระบบ เก็บไฟล์ไว้เป็นส่วนตัวและสำรองข้อมูลพร้อมกับข้อมูลของคุณ การเชื่อมต่อเป็น HTTP ธรรมดา: ใช้เฉพาะ LAN ที่เชื่อถือได้ อย่าเปิดสู่อินเทอร์เน็ตเด็ดขาด เป็นการติดตั้งโหนดเดียว ไม่รองรับคลัสเตอร์ ดาวน์โหลดครั้งแรกประมาณ 151 MB"
+
+[vi-vn]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB là cơ sở dữ liệu tài liệu cho NAS TerraMaster của bạn: lưu trữ, truy vấn và sao chép tài liệu JSON qua HTTP JSON API và giao diện web Fauxton, trong một container duy nhất. Đóng gói từ image container Apache CouchDB chính thức (Apache-2.0). Mọi cơ sở dữ liệu được lưu trong thư mục dữ liệu TOS. Người dùng quản trị là admin; mật khẩu được tạo ngẫu nhiên khi khởi động lần đầu và lưu thành .admin_password trong thư mục dữ liệu. Đọc tệp đó để đăng nhập Fauxton (/_utils/) và chạy thiết lập một lần tạo cơ sở dữ liệu hệ thống. Giữ tệp riêng tư và sao lưu cùng dữ liệu của bạn. Kết nối là HTTP thuần: chỉ dùng trong LAN tin cậy, không bao giờ đưa ra internet. Cài đặt một nút; không có clustering. Lần tải đầu tiên khoảng 151 MB."
+
+[id-id]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB adalah basis data dokumen untuk NAS TerraMaster Anda: simpan, kueri, dan replikasi dokumen JSON melalui HTTP JSON API dan antarmuka web Fauxton, dalam satu kontainer. Dikemas dari image kontainer resmi Apache CouchDB (Apache-2.0). Semua basis data disimpan di folder data TOS. Pengguna admin adalah admin; kata sandinya dibuat secara acak saat pertama kali dimulai dan disimpan sebagai .admin_password di folder data. Baca berkas itu untuk masuk ke Fauxton (/_utils/) dan menjalankan penyiapan satu kali yang membuat basis data sistem. Jaga berkas tetap pribadi dan cadangkan bersama data Anda. Koneksinya HTTP biasa: hanya LAN tepercaya, jangan pernah mengeksposnya ke internet. Instalasi simpul tunggal; clustering tidak tersedia. Unduhan pertama sekitar 151 MB."
+
+[ar-sa]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB هي قاعدة بيانات مستندات لجهاز TerraMaster NAS الخاص بك: خزّن مستندات JSON واستعلم عنها وانسخها عبر HTTP JSON API وواجهة الويب Fauxton، في حاوية واحدة. مُعبأة من صورة حاوية Apache CouchDB الرسمية (Apache-2.0). تُحفظ جميع قواعد البيانات في مجلد بيانات TOS. مستخدم المسؤول هو admin؛ تُنشأ كلمة مروره عشوائيًا عند أول تشغيل وتُحفظ باسم .admin_password في مجلد البيانات. اقرأ ذلك الملف لتسجيل الدخول إلى Fauxton (/_utils/) وتشغيل الإعداد لمرة واحدة الذي ينشئ قواعد بيانات النظام. حافظ على خصوصية الملف وانسخه احتياطيًا مع بياناتك. الاتصال HTTP عادي: شبكة LAN موثوقة فقط، ولا تعرّضه للإنترنت أبدًا. تثبيت بعقدة واحدة؛ التجميع غير متاح. التنزيل الأول حوالي 151 MB."
+
+[he-il]
+name = "Apache CouchDB"
+auth = "__PUBLISHER__"
+descript = "Apache CouchDB הוא מסד נתוני מסמכים עבור ה-NAS של TerraMaster: אחסנו, שאלו ושכפלו מסמכי JSON דרך HTTP JSON API וממשק האינטרנט Fauxton, במכולה אחת. ארוז מתמונת המכולה הרשמית של Apache CouchDB (Apache-2.0). כל מסדי הנתונים נשמרים בתיקיית הנתונים של TOS. משתמש המנהל הוא admin; הסיסמה שלו נוצרת באקראי בהפעלה הראשונה ונשמרת כ-.admin_password בתיקיית הנתונים. קראו את הקובץ כדי להתחבר ל-Fauxton (/_utils/) ולהפעיל את ההתקנה החד-פעמית שיוצרת את מסדי נתוני המערכת. שמרו על הקובץ פרטי וגבו אותו יחד עם הנתונים. החיבור הוא HTTP רגיל: LAN מהימן בלבד, לעולם אל תחשפו לאינטרנט. התקנת צומת יחיד; אשכול אינו זמין. ההורדה הראשונה כ-151 MB."
+

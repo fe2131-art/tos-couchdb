@@ -1,0 +1,76 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Apache CouchDB image (library/couchdb on
+    # Docker Hub, the project's own image), version-pinned
+    # to the 3.5.3 release for both amd64 and arm64
+    # (verified from the registry manifest list),
+    # not latest.
+    image: couchdb:3.5.3
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # /opt/couchdb/data is CouchDB's database directory
+      # (the image's declared volume): every database,
+      # document and index lives here, together with the
+      # generated admin password file (.admin_password,
+      # see the entrypoint below). Mounting the TOS data
+      # folder keeps the databases across restarts and
+      # upgrades. An empty data folder is safe: CouchDB
+      # creates its system files on first start (verified
+      # live), and the Fauxton web UI then offers the
+      # one-time setup that creates the system databases.
+      - /Volume1/DockerAppData/__APP_ID__/data:/opt/couchdb/data
+    # HTTP API / Fauxton web UI port only (5984 inside
+    # the container). The image metadata also lists the
+    # Erlang clustering ports 4369 and 9100; this is a
+    # single-node install, so they are not published
+    # and clustering is not available.
+    ports:
+      - "18161:5984"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # The server admin user name. The password is not
+      # set here: it is generated on first start by the
+      # entrypoint wrapper below, so no credential is
+      # packaged.
+      - COUCHDB_USER=admin
+    # CouchDB 3.x refuses to start without a server
+    # admin, and shipping a fixed password would ship a
+    # known credential, so this entrypoint wrapper
+    # replaces it: on first start it generates a random
+    # password, saves it as .admin_password in the TOS
+    # data folder and exports it as COUCHDB_PASSWORD;
+    # on later starts it reuses that file. Sign in to
+    # Fauxton (/_utils/) as user "admin" with that
+    # password. Keep .admin_password private and backed
+    # up with the data folder: anyone who can read it
+    # is a server admin, and the upstream entrypoint
+    # normalises data-file permissions to 0644. Then it
+    # execs the image's own entrypoint (via tini, as
+    # upstream ships it), which drops to the couchdb
+    # user.
+    entrypoint: ["sh", "-c", "if [ ! -s /opt/couchdb/data/.admin_password ]; then head -c 18 /dev/urandom | od -An -tx1 | tr -d ' \\n' > /opt/couchdb/data/.admin_password && chmod 600 /opt/couchdb/data/.admin_password; fi; COUCHDB_PASSWORD=$(cat /opt/couchdb/data/.admin_password) exec tini -- /docker-entrypoint.sh /opt/couchdb/bin/couchdb"]
+    # The connection is plain HTTP, so use it only on a
+    # trusted LAN and never expose it to the internet
+    # (see the .lang, disclosed in all 26 languages).
+    healthcheck:
+      # The image ships no healthcheck of its own, so
+      # the compose adds one: /_up answers 200 once the
+      # server is up. The image is Debian-based and
+      # ships curl (verified live). Proxy variables are
+      # unset first so the probe always goes directly to
+      # loopback even if the host environment defines a
+      # proxy. Verified live: exit 0 against the running
+      # server, exit 1 against a wrong port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; curl -fsS http://127.0.0.1:5984/_up >/dev/null || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+x-app-meta:
+  web:
+    port: 18161
+    protocol: http
