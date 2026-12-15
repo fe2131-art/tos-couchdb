@@ -10,17 +10,21 @@ services:
     image: couchdb:3.5.3
     container_name: __APP_ID__
     restart: unless-stopped
+    # V1 fix 2026-12-14: the image entrypoint drops to
+    # the couchdb user; made explicit here. The TOS
+    # installer chowns the data folder to this user.
+    user: "couchdb"
+    # /opt/couchdb/data is CouchDB's database directory
+    # (the image's declared volume): every database,
+    # document and index lives here, together with the
+    # generated admin password file (.admin_password,
+    # see the entrypoint below). Mounting the TOS data
+    # folder keeps the databases across restarts and
+    # upgrades. An empty data folder is safe: CouchDB
+    # creates its system files on first start (verified
+    # live), and the Fauxton web UI then offers the
+    # one-time setup that creates the system databases.
     volumes:
-      # /opt/couchdb/data is CouchDB's database directory
-      # (the image's declared volume): every database,
-      # document and index lives here, together with the
-      # generated admin password file (.admin_password,
-      # see the entrypoint below). Mounting the TOS data
-      # folder keeps the databases across restarts and
-      # upgrades. An empty data folder is safe: CouchDB
-      # creates its system files on first start (verified
-      # live), and the Fauxton web UI then offers the
-      # one-time setup that creates the system databases.
       - /Volume1/DockerAppData/__APP_ID__/data:/opt/couchdb/data
     # HTTP API / Fauxton web UI port only (5984 inside
     # the container). The image metadata also lists the
